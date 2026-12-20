@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://b6ujl8bfd65x1"]
+
+[ext_resource type="Script" uid="uid://b62jfmdfpn5" path="res://scripts/hazard.gd" id="1_7a7y0"]
+[ext_resource type="Texture2D" uid="uid://cjbnhra1in7gh" path="res://assets/tilemap_packed.png" id="1_ljd5v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7a7y0"]
+size = Vector2(12, 8)
+
+[node name="Spike" type="Area2D"]
+script = ExtResource("1_7a7y0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ljd5v")
+region_enabled = true
+region_rect = Rect2(144, 62, 18, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_7a7y0")
